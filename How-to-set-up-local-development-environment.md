@@ -1,5 +1,3 @@
-## Local development
-
 1. Create a folder `test-vault` with some `.md` files in it for manual testing
 2. Clone repo into `test-vault/.obsidian/plugins` directory
 3. Clone [`hot-reload` plugin](https://docs.obsidian.md/Plugins/Getting+started/Development+workflow) into same
