@@ -1,0 +1,1 @@
+Welcome to the obsidian-global-search-and-replace wiki!
